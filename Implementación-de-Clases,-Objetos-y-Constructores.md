@@ -1,4 +1,5 @@
-**## Las clases en Python: Una mirada profunda**
+## Las clases en Python: Una mirada profunda
+
 En Python, las clases sirven como herramientas para agrupar datos y funcionalidades relacionadas. Al crear una clase, se define un nuevo tipo de objeto, permitiendo la creación de múltiples instancias con las mismas características. Cada instancia de clase posee atributos que almacenan su estado y métodos que le permiten modificarlo.
 
 A diferencia de otros lenguajes, Python introduce el mecanismo de clases con un enfoque minimalista en cuanto a sintaxis y semántica. Este enfoque se inspira en lenguajes como C++ y Modula-3. Las clases en Python incorporan las características fundamentales de la Programación Orientada a Objetos (POO):
