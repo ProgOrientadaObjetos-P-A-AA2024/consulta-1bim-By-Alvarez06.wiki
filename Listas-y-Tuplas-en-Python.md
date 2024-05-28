@@ -29,3 +29,29 @@ Para acceder a elementos específicos de una lista en Python, se utilizan los í
 
 También se puede acceder a los elementos en orden inverso mediante índices negativos, donde -1 se refiere al último elemento de la lista, -2 al penúltimo y así sucesivamente.
 ![accerder-ultimo-elemento-lista](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-By-Alvarez06/assets/113805826/9d4abb58-b36d-4dfe-b746-43a3b2bce2e2)
+
+### Modificar elementos en una lista
+
+Como se mencionó, las listas nos brindan la facilidad de ser mutables, es decir, poder cambiar el contenido después de su creación.
+![modificando-elemento-lista](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-By-Alvarez06/assets/113805826/a045a593-c77c-4a64-befc-61c1acebe57c)
+
+**Agregando elementos a una lista**
+Para agregar elementos a una lista, se utilizan métodos específicos, como append() y extend().
+
+El método append() agrega un elemento al final de la lista.
+![python-append](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-By-Alvarez06/assets/113805826/450c17c8-094b-4174-8183-340f5e7fa6d0)
+
+El método extend() agrega varios elementos al final de la lista.
+![python-extend](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-By-Alvarez06/assets/113805826/5e55f6e9-0760-4895-bacb-659dae87a555)
+
+## Tuplas y como usarlas
+
+En Python, una tupla es similar a una lista en el sentido de que también puede almacenar varios elementos en una misma variable, de manera ordenada. Sin embargo, a diferencia de las listas, las tuplas son inmutables, lo que significa que no se pueden modificar después de su creación.
+Las tuplas se definen utilizando paréntesis () y cada elemento se separa por una coma.
+![tupla](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-By-Alvarez06/assets/113805826/7d3e5f76-44a7-4b9c-8798-030ed058226b)
+
+### Accediendo a elementos de una tupla
+
+Para acceder a un elemento en una tupla, primero debemos identificar la posición del elemento en la tupla. El índice de un elemento en una tupla comienza en cero, lo que significa que el primer elemento tiene un índice de cero, el segundo elemento tiene un índice de uno, y así sucesivamente.
+Para acceder a la posición del primer elemento seria lo siguiente:
+![acceder-primer-elemento-tupla](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-By-Alvarez06/assets/113805826/22faf812-c654-4657-a614-ef31d4b7bc3f)
