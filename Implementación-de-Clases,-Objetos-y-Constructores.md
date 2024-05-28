@@ -1,4 +1,4 @@
-## Las clases en Python: Una mirada profunda
+## Las clases en Python
 
 En Python, las clases sirven como herramientas para agrupar datos y funcionalidades relacionadas. Al crear una clase, se define un nuevo tipo de objeto, permitiendo la creación de múltiples instancias con las mismas características. Cada instancia de clase posee atributos que almacenan su estado y métodos que le permiten modificarlo.
 
@@ -30,3 +30,10 @@ Java: Herencia simple: una clase solo puede heredar de una única clase base.
 **Modificación de clases:**
 Python: Las clases pueden modificarse dinámicamente en tiempo de ejecución.
 Java: Las clases no pueden modificarse una vez compiladas.
+
+## Implementación de Clases en Python
+
+Para declarar una clase en Python, se utiliza la palabra reservada **"class"** seguida del nombre de dicha clase. A continuación, te mostramos un ejemplo básico de declaración de una clase en Python:
+![cls1](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-By-Alvarez06/assets/113805826/13e7d005-6e5e-4321-bb9d-26fa5f9db9da)
+
+En este ejemplo, hemos creado una clase llamada **"Persona"** la cual se procede a definir un **constructor** (el cual se usa la sintaxis __init__) con dos atributos (**"nombre"** y **"edad"**). Seguido de esto, como se puede observar para definir métodos dentro de la clase se utliza el prefijo reservado **"def"** el cual nos indica que se va a crear un método (como en el caso igual del constructor) y se crea un método llamado **"saludar"** que imprime un saludo personalizado. Luego creamos dos objetos de la clase Persona, «persona1» y «persona2«, y llamamos al método «saludar» en cada objeto.
