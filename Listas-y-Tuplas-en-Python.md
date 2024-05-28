@@ -48,6 +48,7 @@ El método extend() agrega varios elementos al final de la lista.
 
 En Python, una tupla es similar a una lista en el sentido de que también puede almacenar varios elementos en una misma variable, de manera ordenada. Sin embargo, a diferencia de las listas, las tuplas son inmutables, lo que significa que no se pueden modificar después de su creación.
 Las tuplas se definen utilizando paréntesis () y cada elemento se separa por una coma.
+
 ![tupla](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-By-Alvarez06/assets/113805826/7d3e5f76-44a7-4b9c-8798-030ed058226b)
 
 ### Accediendo a elementos de una tupla
