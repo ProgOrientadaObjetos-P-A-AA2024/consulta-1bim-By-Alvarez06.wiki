@@ -55,3 +55,37 @@ Las tuplas se definen utilizando paréntesis () y cada elemento se separa por un
 Para acceder a un elemento en una tupla, primero debemos identificar la posición del elemento en la tupla. El índice de un elemento en una tupla comienza en cero, lo que significa que el primer elemento tiene un índice de cero, el segundo elemento tiene un índice de uno, y así sucesivamente.
 Para acceder a la posición del primer elemento seria lo siguiente:
 ![acceder-primer-elemento-tupla](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-By-Alvarez06/assets/113805826/22faf812-c654-4657-a614-ef31d4b7bc3f)
+
+## Ventajas y desventajas entre listas y tuplas en Python
+
+###Listas:
+
+**Ventajas:**
+
+Mutabilidad: Las listas pueden modificarse después de su creación, lo que las hace ideales para almacenar y manipular datos dinámicos.
+
+Versatilidad: Las listas soportan una amplia gama de operaciones, como agregar, eliminar, modificar e insertar elementos.
+
+Almacenamiento de elementos duplicados: Las listas permiten almacenar elementos duplicados, lo que puede ser útil en algunos casos.
+
+**Desventajas:**
+
+Consumo de memoria: Las listas pueden consumir más memoria que las tuplas, ya que su estructura mutable requiere información adicional para administrar los cambios.
+
+Complejidad: La mutabilidad de las listas puede aumentar la complejidad del código, ya que requiere considerar posibles modificaciones en los datos almacenados.
+
+###Tuplas:
+
+**Ventajas:**
+
+Inmutabilidad: Las tuplas no pueden modificarse después de su creación, lo que las hace ideales para almacenar datos estáticos que no requieren cambios.
+
+Seguridad: La inmutabilidad de las tuplas garantiza la integridad de los datos y evita modificaciones accidentales que podrían afectar el funcionamiento del programa.
+
+Eficiencia: Las tuplas son más eficientes en términos de consumo de memoria y rendimiento, ya que su estructura inmutable no requiere información adicional para administrar cambios.
+
+**Desventajas:**
+
+Rigidez: La inmutabilidad de las tuplas las hace menos flexibles para el manejo de datos dinámicos que requieren actualizaciones constantes.
+
+Limitaciones de operaciones: Las tuplas solo permiten operaciones de lectura y acceso a sus elementos, no admiten modificaciones directas.
