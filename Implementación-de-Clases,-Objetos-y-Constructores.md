@@ -31,14 +31,14 @@ Java: Herencia simple: una clase solo puede heredar de una única clase base.
 Python: Las clases pueden modificarse dinámicamente en tiempo de ejecución.
 Java: Las clases no pueden modificarse una vez compiladas.
 
-## Implementación de Clases en Python
+# Implementación de Clases en Python
 
 Para declarar una clase en Python, se utiliza la palabra reservada **"class"** seguida del nombre de dicha clase. A continuación, te mostramos un ejemplo básico de declaración de una clase en Python:
 ![cls1](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-By-Alvarez06/assets/113805826/13e7d005-6e5e-4321-bb9d-26fa5f9db9da)
 
 En este ejemplo, hemos creado una clase llamada **"Persona"** la cual se procede a definir un **constructor** (el cual se usa la sintaxis __init__) con dos atributos (**"nombre"** y **"edad"**). Seguido de esto, como se puede observar para definir métodos dentro de la clase se utliza el prefijo reservado **"def"** el cual nos indica que se va a crear un método (como en el caso igual del constructor) y se crea un método llamado **"saludar"** que imprime un saludo personalizado. Luego creamos dos objetos de la clase Persona, «persona1» y «persona2«, y llamamos al método «saludar» en cada objeto.
 
-# Herencias de Clase
+## Herencias de Clase
 
 La herencia de clases es un pilar fundamental de la programación orientada a objetos. Permite aprovechar las características de una clase existente ("clase base" o "superclase") para crear una nueva clase ("clase derivada" o "subclase") que las herede y las amplíe como en el ejemplo a continuación.
 ![cls7](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-By-Alvarez06/assets/113805826/088f4222-bd92-4a1a-a5cf-48ae71806325)
