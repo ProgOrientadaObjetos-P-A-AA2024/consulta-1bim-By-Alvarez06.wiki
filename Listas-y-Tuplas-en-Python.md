@@ -58,7 +58,7 @@ Para acceder a la posición del primer elemento seria lo siguiente:
 
 ## Ventajas y desventajas entre listas y tuplas en Python
 
-###Listas:
+### Listas:
 
 **Ventajas:**
 
@@ -74,7 +74,7 @@ Consumo de memoria: Las listas pueden consumir más memoria que las tuplas, ya q
 
 Complejidad: La mutabilidad de las listas puede aumentar la complejidad del código, ya que requiere considerar posibles modificaciones en los datos almacenados.
 
-###Tuplas:
+### Tuplas:
 
 **Ventajas:**
 
