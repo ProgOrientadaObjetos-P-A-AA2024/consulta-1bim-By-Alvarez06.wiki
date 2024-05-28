@@ -10,6 +10,7 @@ A diferencia de otros lenguajes, Python introduce el mecanismo de clases con un 
 Las instancias de clase pueden almacenar una cantidad arbitraria de datos de cualquier tipo. Similar a los módulos, las clases participan del dinamismo de Python: se crean y modifican en tiempo de ejecución.
 
 En comparación con Java, las clases en Python poseen algunas diferencias clave:
+
 **Tipado:**
 Python: Tipado dinámico: el tipo de dato de una variable se determina en tiempo de ejecución.
 Java: Tipado estático: el tipo de dato de una variable se declara explícitamente y debe ser consistente a lo largo del programa.
