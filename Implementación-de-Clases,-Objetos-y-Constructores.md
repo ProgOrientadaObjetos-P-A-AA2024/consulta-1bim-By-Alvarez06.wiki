@@ -45,6 +45,6 @@ La herencia de clases es un pilar fundamental de la programación orientada a ob
 
 En este ejemplo, observamos la creación de una clase "Estudiante" que hereda de la clase "Persona". La clase "Estudiante" no solo posee los atributos y métodos de la clase "Persona", sino que también incluye un atributo adicional llamado "curso" y un método adicional llamado "presentarse".
 
-Para inicializar una instancia de la clase "Estudiante", se utiliza la función "super()". Esta función permite llamar al método "init" de la clase base ("Persona"), garantizando que se inicialicen correctamente los atributos heredados. De este modo, la clase "Estudiante" aprovecha las funcionalidades de la clase "Persona" y las complementa con sus propias características específicas.
+Para inicializar una instancia de la clase "Estudiante", se utiliza la función **"super()"**. Esta función permite llamar al método **"init"** de la clase base ("Persona"), garantizando que se inicialicen correctamente los atributos heredados. De este modo, la clase "Estudiante" aprovecha las funcionalidades de la clase "Persona" y las complementa con sus propias características específicas.
 
 En resumen, la herencia de clases permite reutilizar código y crear jerarquías de clases que reflejan relaciones entre objetos del mundo real. La clase "Estudiante" es un ejemplo claro de cómo se puede extender una clase base ("Persona") para crear una clase más especializada ("Estudiante") con atributos y métodos específicos de su dominio.
