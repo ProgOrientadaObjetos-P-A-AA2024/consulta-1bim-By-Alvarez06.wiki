@@ -33,6 +33,7 @@ También se puede acceder a los elementos en orden inverso mediante índices neg
 ### Modificar elementos en una lista
 
 Como se mencionó, las listas nos brindan la facilidad de ser mutables, es decir, poder cambiar el contenido después de su creación.
+
 ![modificando-elemento-lista](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-By-Alvarez06/assets/113805826/a045a593-c77c-4a64-befc-61c1acebe57c)
 
 **Agregando elementos a una lista**
