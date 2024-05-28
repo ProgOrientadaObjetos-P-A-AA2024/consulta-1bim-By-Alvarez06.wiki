@@ -10,3 +10,22 @@ Las **listas** se caracterizan por su naturaleza **mutable**, lo que permite la 
 Por otro lado, las **tuplas** se distinguen por su **inmutabilidad**, lo que significa que sus elementos no pueden ser alterados una vez creadas. Esta característica las convierte en **estructuras seguras y confiables** para el almacenamiento de datos estáticos que no requieren modificaciones. Su inmutabilidad las hace ideales para usar como claves de diccionarios, valores constantes o parámetros de funciones. Las tuplas garantizan la integridad de los datos y evitan cambios accidentales que podrían afectar el funcionamiento del programa.
 
 En resumen, la elección entre listas y tuplas en Python depende de las características específicas del problema que se esté abordando y de las necesidades de manejo de datos. La comprensión de las diferencias y ventajas de cada estructura permite tomar decisiones informadas y optimizar el código. Las listas son ideales para datos dinámicos que requieren actualizaciones, mientras que las tuplas son ideales para datos estáticos que no requieren modificaciones. La elección adecuada entre ambas estructuras contribuye a la creación de programas robustos, eficientes y seguros
+
+## Listas y como usarlas
+
+En Python, una lista es un tipo de datos que permite almacenar varios elementos en una misma variable, de manera ordenada.
+
+Cada elemento se separa por una coma y se coloca entre corchetes []. La lista puede contener elementos de diferentes tipos de datos como enteros, flotantes, cadenas de caracteres, entre otros.
+![listas-python](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-By-Alvarez06/assets/113805826/617504ca-bd0a-4103-932b-a994ad6c4b44)
+
+Una lista en Python es un objeto mutable, lo que significa que se puede modificar después de su creación.
+
+Las listas tienen una serie de métodos útiles que se pueden utilizar para agregar, eliminar o modificar elementos en la lista.
+
+### Acceder a elementos de una lista
+
+Para acceder a elementos específicos de una lista en Python, se utilizan los índices. Los índices en Python comienzan en 0 y se incrementan en 1 para cada elemento siguiente en la lista.
+<img width="569" alt="acceder-primer-elemento-lista" src="https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-By-Alvarez06/assets/113805826/b2d77265-1f5f-4955-838d-158709c24ff6">
+
+También se puede acceder a los elementos en orden inverso mediante índices negativos, donde -1 se refiere al último elemento de la lista, -2 al penúltimo y así sucesivamente.
+![accerder-ultimo-elemento-lista](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-By-Alvarez06/assets/113805826/9d4abb58-b36d-4dfe-b746-43a3b2bce2e2)
